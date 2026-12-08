@@ -1,0 +1,233 @@
+.registration {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  background-color: var(--colorbackground);
+}
+
+.registration .nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 80px;
+  align-self: stretch;
+  width: 100%;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.registration .logo {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--text-h3-font-family);
+  font-weight: var(--text-h3-font-weight);
+  color: var(--colorprimary);
+  font-size: var(--text-h3-font-size);
+  letter-spacing: var(--text-h3-letter-spacing);
+  line-height: var(--text-h3-line-height);
+  white-space: nowrap;
+  font-style: var(--text-h3-font-style);
+}
+
+.registration .nav-links {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 28px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.registration .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--text-body-font-family);
+  font-weight: var(--text-body-font-weight);
+  color: var(--colormuted);
+  font-size: var(--text-body-font-size);
+  letter-spacing: var(--text-body-letter-spacing);
+  line-height: var(--text-body-line-height);
+  white-space: nowrap;
+  font-style: var(--text-body-font-style);
+}
+
+.registration .form-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px 80px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.registration .form-title {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--text-h2-font-family);
+  font-weight: var(--text-h2-font-weight);
+  color: var(--colortext);
+  font-size: var(--text-h2-font-size);
+  letter-spacing: var(--text-h2-letter-spacing);
+  line-height: var(--text-h2-line-height);
+  font-style: var(--text-h2-font-style);
+}
+
+.registration .registration-form {
+  display: flex;
+  flex-direction: column;
+  width: 560px;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 32px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: var(--colorcard);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: var(--colorborder);
+  box-shadow: var(--effect-card-shadow);
+}
+
+.registration .div {
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  position: relative;
+}
+
+.registration .label {
+  color: var(--colortext);
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--text-label-font-family);
+  font-weight: var(--text-label-font-weight);
+  font-size: var(--text-label-font-size);
+  letter-spacing: var(--text-label-letter-spacing);
+  line-height: var(--text-label-line-height);
+  font-style: var(--text-label-font-style);
+}
+
+.registration .input {
+  padding: 12px 14px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: var(--colorbackground);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: var(--colorborder);
+  font-family: var(--text-body-font-family);
+  font-weight: var(--text-body-font-weight);
+  color: var(--colormuted);
+  font-size: var(--text-body-font-size);
+  letter-spacing: var(--text-body-letter-spacing);
+  line-height: var(--text-body-line-height);
+  white-space: nowrap;
+  font-style: var(--text-body-font-style);
+}
+
+.registration .row-phone-tickets {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.registration .div-2 {
+  flex: 1;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  position: relative;
+}
+
+.registration .placeholder-wrapper {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px 14px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: var(--colorbackground);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: var(--colorborder);
+}
+
+.registration .placeholder {
+  position: relative;
+  width: fit-content;
+  font-family: var(--text-body-font-family);
+  font-weight: var(--text-body-font-weight);
+  color: var(--colormuted);
+  font-size: var(--text-body-font-size);
+  letter-spacing: var(--text-body-letter-spacing);
+  line-height: var(--text-body-line-height);
+  white-space: nowrap;
+  font-style: var(--text-body-font-style);
+}
+
+.registration .terms-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.registration .checkbox {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  background-color: var(--colorbackground);
+  border-radius: 4px;
+  border: 1px solid;
+  border-color: var(--colorborder);
+}
+
+.registration .btn-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: var(--colorprimary);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.registration .label-2 {
+  color: var(--colorcard);
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--text-label-font-family);
+  font-weight: var(--text-label-font-weight);
+  font-size: var(--text-label-font-size);
+  letter-spacing: var(--text-label-letter-spacing);
+  line-height: var(--text-label-line-height);
+  font-style: var(--text-label-font-style);
+}
